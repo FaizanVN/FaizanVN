@@ -86,7 +86,7 @@ Contributed as a backend collaborator on additional team projects at Virtuenetz 
 | **DevCastle** | — | Collaborator |
 | **Cantomate** | — | Collaborator |
 | **Fixofelix Report Builder** | — | Report builder — collaborator |
-| **FMS** | Node.js, TypeScript, Express, Prisma, React, Vite, Redux Toolkit, Tailwind CSS | Management system — APIs (208 commits, 5 contributors) and web app (361 commits, 7 contributors); backend with Prisma/Mongoose, Socket.IO, Stripe, Firebase, AWS S3/Cloudinary; web with maps, charts, and Excel/PDF exports — collaborator |
+| **FMS — Fleet Management System** | Node.js, TypeScript, Express, Prisma, React, Vite, Redux Toolkit, Tailwind CSS | Fleet Management System — APIs (208 commits, 5 contributors) and web app (361 commits, 7 contributors) covering vehicle service and periodic records; backend with Prisma/Mongoose, Socket.IO, Stripe, Firebase, AWS S3/Cloudinary; web with maps, charts, and Excel/PDF exports — collaborator |
 | **IFL ALMS** | — | Collaborator |
 | **OHGS** | — | Collaborator |
 | **TechLD** | — | Admin panel and technician backend — collaborator |
