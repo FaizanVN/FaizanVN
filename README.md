@@ -12,7 +12,7 @@ Rahim Yar Khan, Pakistan — Open to Remote
 
 ## About Me
 
-I'm a Full-Stack Developer with 2+ years of experience building scalable web applications and backend systems. I enjoy turning complex business problems into clean, maintainable code — from database schemas and RESTful APIs all the way through to modern UIs.
+I'm a Full-Stack Developer with 3 years of experience building scalable web applications and backend systems. I enjoy turning complex business problems into clean, maintainable code — from database schemas and RESTful APIs all the way through to modern UIs.
 
 - Currently working as a **Backend Developer at Virtuenetz Limited**
 - Shipping Laravel / Node.js APIs, ERP / CRM / loyalty / compliance platforms
@@ -71,6 +71,25 @@ I'm a Full-Stack Developer with 2+ years of experience building scalable web app
 | **Canteen Management System** | Laravel | Meal operations, order management, and inventory tracking across multiple locations |
 
 > Pinned repos below have live demos and source code.
+
+---
+
+## Additional Collaborative Projects
+
+Contributed as a backend collaborator on additional team projects at Virtuenetz Limited. Code for these client projects is in private repositories, so no public links are listed here.
+
+| Project | Stack | What it is |
+|---|---|---|
+| **Kitchen Konnect** | Node.js, Express, Next.js, PostgreSQL, Stripe | Food marketplace connecting home chefs with customers — backend, admin panel, chef portal, and customer website |
+| **Chordenet** | NestJS, PostgreSQL, Stripe, Redis | Voice email SaaS for Gmail and Outlook — backend and frontend, with Stripe subscription billing |
+| **AEC** | — | Backend and frontend — collaborator |
+| **DevCastle** | — | Collaborator |
+| **Cantomate** | — | Collaborator |
+| **Fixofelix Report Builder** | — | Report builder — collaborator |
+| **FMS** | — | APIs and web — collaborator |
+| **IFL ALMS** | — | Collaborator |
+| **OHGS** | — | Collaborator |
+| **TechLD** | — | Admin panel and technician backend — collaborator |
 
 ---
 
