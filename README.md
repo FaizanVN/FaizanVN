@@ -80,16 +80,16 @@ Contributed as a backend collaborator on additional team projects at Virtuenetz 
 
 | Project | Stack | What it is |
 |---|---|---|
-| **Kitchen Konnect** | Node.js, Express, Next.js, PostgreSQL, Stripe | Food marketplace connecting home chefs with customers — backend, admin panel, chef portal, and customer website |
-| **Chordenet** | NestJS, PostgreSQL, Stripe, Redis | Voice email SaaS for Gmail and Outlook — backend and frontend, with Stripe subscription billing |
+| **Kitchen Konnect** | Node.js, Express, Next.js, PostgreSQL, Redis, Stripe, PayPal | Food marketplace connecting home chefs with customers — backend, admin panel, chef portal, and customer website; OTP auth, live video streaming, Socket.IO chat |
+| **ChordeNet** | Next.js, Node.js, Express, PostgreSQL, FFmpeg, AWS S3, Stripe | Voice email extension for Gmail and Outlook — record a voice message and send it from the inbox; user panel shows sent voices for review, with subscription limits on sends/saves; frontend, admin and backend |
 | **AEC** | — | Backend and frontend — collaborator |
 | **DevCastle** | — | Collaborator |
-| **Cantomate** | — | Collaborator |
-| **Fixofelix Report Builder** | — | Report builder — collaborator |
-| **FMS — Fleet Management System** | Node.js, TypeScript, Express, Prisma, React, Vite, Redux Toolkit, Tailwind CSS | Fleet Management System — APIs (208 commits, 5 contributors) and web app (361 commits, 7 contributors) covering vehicle service and periodic records; backend with Prisma/Mongoose, Socket.IO, Stripe, Firebase, AWS S3/Cloudinary; web with maps, charts, and Excel/PDF exports — collaborator |
-| **IFL ALMS** | — | Collaborator |
-| **OHGS** | — | Collaborator |
-| **TechLD** | — | Admin panel and technician backend — collaborator |
+| **Cantomate** | Laravel, MySQL | Canteen management system — menus, inventory, meal scheduling, orders, monthly reports, and tea-tracking with per-item weightage costing |
+| **Fixo Felix — AI Report Builder** | Next.js, TypeScript, Supabase, Claude API | AI tool converting a photo of a handwritten job sheet into a branded PDF report, with human-in-the-loop review |
+| **FMS — Fleet Management System** | Node.js, TypeScript, Express, Prisma, React, Vite, Redux Toolkit, Tailwind CSS | Fleet Management System — APIs (208 commits, 5 contributors) and web app (361 commits, 7 contributors) covering vehicle service and periodic records; field-level RBAC, ~35 Prisma models, backend with Prisma/Mongoose, Socket.IO, Stripe, Firebase, AWS S3/Cloudinary; web with maps, charts, and Excel/PDF exports — collaborator |
+| **IFL ALMS** | Laravel, MySQL | Agricultural Land Management System — crops, fruit plants, farm assets, expenses and employees; maintained/extended a long-lived legacy system |
+| **OHGS** | Laravel, MySQL | Golf Society Management System — memberships, competitions, fixtures, funds, and templated email campaigns via queues |
+| **TechID** | Next.js, Node.js, Express, PostgreSQL, MongoDB | Technician Management Platform — admin panel and API for technicians, users, permissions and surveys; Zod validation, Docker, Swagger, Socket.IO |
 
 ---
 
